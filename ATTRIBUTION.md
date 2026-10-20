@@ -25,5 +25,9 @@ build documentation.
 
 `assets/ellis-institute-finland-logo.png` is the official ELLIS Institute
 Finland horizontal logo. ELLIS names and marks remain the property of their
-owners. The content license does not grant trademark rights or imply endorsement.
+owners. `assets/aalto_icl_lockup_blue.png` and
+`assets/aalto_icl_lockup_blue_notagline.png` contain Aalto University and
+Intelligent Computing Lab marks. These names and marks remain the property of
+their respective owners. The content license does not grant trademark rights or
+imply endorsement.
 The original Tencent HY logo from the source archive is not included.

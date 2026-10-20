@@ -1,7 +1,7 @@
 # ELLIS Institute Finland arXiv Template
 
 A single-column LaTeX preprint template for arXiv with the ELLIS Institute Finland
-logo in the top-left corner of the first page, above a thin rule. Includes
+and Aalto Intelligent Computing Lab logos in the first-page header, above a thin rule. Includes
 NeurIPS-style Times typography, US-letter pages, numeric citations, and generic
 section, equation, table, figure, and appendix examples.
 
@@ -16,17 +16,23 @@ section, equation, table, figure, and appendix examples.
 4. Build the PDF using the command below.
 
 `main.tex` is the root document. Styling lives in `arxiv-ellis.sty`.
-The logo is set by one line in the `firstpage` style of `arxiv-ellis.sty`:
+The institutional logos are set in the `firstpage` style of `arxiv-ellis.sty`:
 
 ```latex
 \fancypagestyle{firstpage}{
   \lhead{
-  \includegraphics[height=19pt]{assets/ellis-institute-finland-logo.png}}
+    \includegraphics[height=20pt]{assets/ellis-institute-finland-logo.png}
+  }
+  \rhead{
+    \includegraphics[height=20pt]{assets/aalto_icl_lockup_blue_notagline.png}
+  }
   ...
 }
 ```
 
-Change the file or height there, or delete the `\includegraphics` line to omit the logo.
+Change either file or height there, or delete the corresponding
+`\includegraphics` line to omit a logo. The alternative
+`assets/aalto_icl_lockup_blue.png` includes the Aalto University tagline.
 
 For author-year citations, remove the `\PassOptionsToPackage{numbers,...}{natbib}`
 line in `main.tex`.

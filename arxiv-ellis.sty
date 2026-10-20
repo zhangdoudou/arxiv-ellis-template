@@ -280,9 +280,9 @@
 }
 
 % ---------------------------------------------------------------------
-% Page styles: thin gray rule in the header on every page; the logo sits
-% above the rule on the first page only. Change the logo file or height in
-% the \includegraphics line below; delete that line to omit the logo.
+% Page styles: thin gray rule in the header on every page; the logos sit
+% above the rule on the first page only. Change either logo file or height in
+% the \includegraphics lines below; delete a line to omit that logo.
 % ---------------------------------------------------------------------
 \definecolor{ellisheadrule}{HTML}{4D4D4D}
 \pagestyle{fancy}
@@ -292,7 +292,11 @@
 
 \fancypagestyle{firstpage}{
   \lhead{
-  \includegraphics[height=19pt]{assets/ellis-institute-finland-logo.png}}
+    \includegraphics[height=20pt]{assets/ellis-institute-finland-logo.png}
+  }
+  \rhead{
+    \includegraphics[height=20pt]{assets/aalto_icl_lockup_blue_notagline.png}
+  }
   \renewcommand{\headrule}{{\color{ellisheadrule}\hrule\@height\headrulewidth\@width\headwidth\vskip-\headrulewidth}}
 }
 
