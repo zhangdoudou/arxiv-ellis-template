@@ -1,7 +1,7 @@
 # ELLIS Institute Finland arXiv Template
 
 A single-column LaTeX preprint template for arXiv with the ELLIS Institute Finland
-and Aalto Intelligent Computing Lab logos in the first-page header, above a thin rule. Includes
+and Aalto Intelligent Convergence Lab logos in the first-page header, above a thin rule. Includes
 NeurIPS-style Times typography, US-letter pages, numeric citations, and generic
 section, equation, table, figure, and appendix examples.
 
